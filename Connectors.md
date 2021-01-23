@@ -11,3 +11,6 @@ Manually replace the Molex and Dupont connectors with JST-XH connectors by cutti
 Another method would be to buy JST-XH 2.54mm Male wired cable connectors. Then cut, strip and solder and cover with shrink tube. This is probably as time consuming as crimping in the end. For some this is easier than crimping all those small pins to wires.
 
 Of all these methods the cheapest is to crimp your own, the easiest is to buy the Adaptrboards and the most expensive is to solder them up. The Adaptrboards also have the advantage in they address the induction probe without having to wire in additional components. But if you are in a hurry and want to upgrade now, these are your options.
+
+I used these adapters from Printed Solid on the Simple Metal. They are pretty bulky and there isn't a whole lot of room under a PBSM. I still had to fix all of the end stops, fans, plus the thermistors and the probe by hand. So they really only saved the time of fixing the Stepper wires.
+https://www.printedsolid.com/products/skr-extend-cable-kit?fbclid=IwAR1HtP6hdp2czpDyP4rYFYzqKEdgRCSckEsFYwhHGXGmxiyFWofSCMKluWk
